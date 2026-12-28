@@ -26,13 +26,8 @@ npm run lint
 - `app/globals.css`: design tokens and all styles, written mobile-first.
 - `app/sitemap.ts`, `app/robots.ts`, `app/opengraph-image.tsx`: SEO files served by Next.js.
 
-## Photographs are not in this repository
+## Photographs
 
-The studio's photographs show its clients, including children, and the demo is private until the studio approves it. They are kept out of git on purpose (see `.gitignore`).
-
-To run the site with pictures, put the studio's images here:
-
-- `public/img/work/` with the files listed in `app/work-manifest.json`
-- `public/img/set.jpg` and `public/img/family.jpg`
+The pictures in `public/img/` (the story photos in `public/img/work/`, plus `set.jpg` and `family.jpg`) are The Tushar Studio's own work and show its clients. They are web-size copies used for this demo only and belong to the studio. Please don't reuse them elsewhere.
 
 The logo (`public/img/logo-horizontal.png`) is a concept and is not yet approved by the studio.

@@ -40,15 +40,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# private client material: the studio's photographs show its clients (including children).
-# Keep them out of a public repo until the studio approves; the site needs them locally.
-/public/img/work/
+# client photographs not used by the site stay out of git
+# (the photos the site uses are committed on purpose, at the owner's request)
 /public/img/bridal.jpg
 /public/img/prewedding.jpg
 /public/img/portrait.jpg
 /public/img/kids.jpg
-/public/img/family.jpg
-/public/img/set.jpg
 /tushar-studio-assets.zip
 /assets/
 /.taste-skill/
