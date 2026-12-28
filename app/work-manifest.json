@@ -1,0 +1,164 @@
+{
+ "weddings": [
+  {
+   "src": "/img/work/weddings-1.jpg",
+   "w": 725,
+   "h": 1000
+  },
+  {
+   "src": "/img/work/weddings-2.jpg",
+   "w": 1000,
+   "h": 1250
+  },
+  {
+   "src": "/img/work/weddings-3.jpg",
+   "w": 1000,
+   "h": 1000
+  },
+  {
+   "src": "/img/work/weddings-4.jpg",
+   "w": 1000,
+   "h": 1000
+  },
+  {
+   "src": "/img/work/weddings-5.jpg",
+   "w": 720,
+   "h": 1170
+  }
+ ],
+ "prewedding": [
+  {
+   "src": "/img/work/prewedding-1.jpg",
+   "w": 577,
+   "h": 870
+  },
+  {
+   "src": "/img/work/prewedding-2.jpg",
+   "w": 1000,
+   "h": 1262
+  },
+  {
+   "src": "/img/work/prewedding-3.jpg",
+   "w": 1000,
+   "h": 665
+  },
+  {
+   "src": "/img/work/prewedding-4.jpg",
+   "w": 480,
+   "h": 602
+  },
+  {
+   "src": "/img/work/prewedding-5.jpg",
+   "w": 1000,
+   "h": 1000
+  },
+  {
+   "src": "/img/work/prewedding-6.jpg",
+   "w": 720,
+   "h": 1280
+  }
+ ],
+ "maternity": [
+  {
+   "src": "/img/work/maternity-1.jpg",
+   "w": 320,
+   "h": 481
+  },
+  {
+   "src": "/img/work/maternity-2.jpg",
+   "w": 691,
+   "h": 1033
+  },
+  {
+   "src": "/img/work/maternity-3.jpg",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "src": "/img/work/maternity-4.jpg",
+   "w": 960,
+   "h": 960
+  }
+ ],
+ "kids": [
+  {
+   "src": "/img/work/kids-1.jpg",
+   "w": 910,
+   "h": 688
+  },
+  {
+   "src": "/img/work/kids-2.jpg",
+   "w": 720,
+   "h": 1120
+  },
+  {
+   "src": "/img/work/kids-3.jpg",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "src": "/img/work/kids-4.jpg",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "src": "/img/work/kids-5.jpg",
+   "w": 720,
+   "h": 1280
+  }
+ ],
+ "portraits": [
+  {
+   "src": "/img/work/portraits-1.jpg",
+   "w": 1000,
+   "h": 1250
+  },
+  {
+   "src": "/img/work/portraits-2.jpg",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "src": "/img/work/portraits-3.jpg",
+   "w": 320,
+   "h": 482
+  },
+  {
+   "src": "/img/work/portraits-4.jpg",
+   "w": 480,
+   "h": 657
+  },
+  {
+   "src": "/img/work/portraits-5.jpg",
+   "w": 720,
+   "h": 900
+  }
+ ],
+ "family": [
+  {
+   "src": "/img/work/family-1.jpg",
+   "w": 888,
+   "h": 664
+  },
+  {
+   "src": "/img/work/family-2.jpg",
+   "w": 672,
+   "h": 893
+  },
+  {
+   "src": "/img/work/family-3.jpg",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "src": "/img/work/family-4.jpg",
+   "w": 853,
+   "h": 853
+  },
+  {
+   "src": "/img/work/family-5.jpg",
+   "w": 720,
+   "h": 720
+  }
+ ]
+}
